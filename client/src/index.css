@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Jost', 'sans-serif', 'system-ui', 'apple-system', system-ui, -apple-system, BlinkMacSystemFont, 
+    'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, "OpennSans", "Helvelica Neue", 'sans-serif';
+}
+
+.bg-form {
+  background-image: url('/images/menuqr.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.5); 
+  background-blend-mode: darken;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
